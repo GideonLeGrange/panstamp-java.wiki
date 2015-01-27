@@ -10,4 +10,7 @@ You can read all about them [here](http://www.panstamp.com/) and [here](https://
 
 ## What next
 
+* [Get the library](Get the library)
+
+
 
