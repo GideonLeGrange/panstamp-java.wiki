@@ -1,4 +1,3 @@
-# About this library
 
 The panstamp-java library provides Java programmers the ability to write gateway applications that can interface with panStamp Arduino RF networks. 
 
