@@ -14,3 +14,9 @@ If we want to know if a single device is on the network, we can query the gatewa
 boolean hasIt = nw.hasDevice(5);
 System.out.printf("Do we have device #5? %s\n", (hasIt ? "yes" : "no"));
 ```
+
+If we know that a device exists on the network, we can retrieve the ```PanStamp``` instance for it by it's address:
+```java
+PanStamp dev = nw.getDevice(2);
+```
+
