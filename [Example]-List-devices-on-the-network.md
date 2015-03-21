@@ -7,3 +7,10 @@ for (PanStamp device : devices) {
    System.out.printf("panStamp with address %d is on the network\n", device.getAddress(), device.getName());
 }
 ```
+
+If we want to know if a single device is on the network, we can guery the gateway with the address of the device:
+
+```java
+boolean hasIt = nw.hasDevice(5);
+System.out.printf("Do we have device #5? %s\n", (hasIt ? "yes" : "no"));
+```
