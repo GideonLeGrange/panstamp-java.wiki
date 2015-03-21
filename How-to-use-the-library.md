@@ -3,3 +3,4 @@ These examples assume we have a panStamp network connected established and a pan
 
 # Simple examples 
 [Open a serial connected network]([Example] Open a network)
+[Get a list all panStamp devices on the network]([Example] List devices on the network)
