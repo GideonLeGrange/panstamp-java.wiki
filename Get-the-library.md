@@ -29,3 +29,7 @@ Add the dependency below to your pom.xml to use the artifact from Maven Central:
 ```
 
 Make sure the ```version``` tag contains the latsest release version.
+
+# What next
+
+* [Learn how to use the library](How to use the library)
