@@ -8,3 +8,5 @@ nw.close();
 ```
 
 In the above example the serial port used is ```/dev/ttyUSB0``` but on Windows it will be something like ```COM3```. 
+
+Next: [[Example] Work with devices on the network]([Example] Work with devices on the network)
