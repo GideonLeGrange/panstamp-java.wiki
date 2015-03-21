@@ -19,4 +19,6 @@ If we know that a device exists on the network, we can retrieve the ```PanStamp`
 ```java
 PanStamp dev = nw.getDevice(2);
 ```
-
+# What's next
+* [Receive device events]([Example] Receive device events)
+* [Work with registers]([Example] Work with registers)
