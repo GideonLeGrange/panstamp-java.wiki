@@ -1,4 +1,3 @@
-
 These examples assume we have a panStamp network connected established and a panStamp running the 'modem' sketch connected to a computer using a panStick USB dongle. 
 
 # Simple examples 
