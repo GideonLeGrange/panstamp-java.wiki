@@ -16,4 +16,4 @@ Some simple examples show the basics:
 TBD
 
 ### What's next
-* * [Open a network](Open a network)
+* [Open a network](Open a network)
