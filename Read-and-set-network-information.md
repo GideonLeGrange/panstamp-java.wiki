@@ -16,7 +16,7 @@ nw.setNetworkId(0x1234);
 ```
 
 Other settings are manipulated in a similar fashion, and reading the API JavaDoc should be sufficient to understand those. 
-
+	
 ### What's next
 * [Work with devices on the network](Work with devices on the network)
 * [Receive network events](Receive network events)
