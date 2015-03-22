@@ -7,7 +7,6 @@ PanStamps are autonomous low-power wireless modules programmable from the Arduin
 
 You can read all about them [on their commercial site](http://www.panstamp.com/) and [their wiki](https://github.com/panStamp/panstamp/wiki). There's a GitHub [repository](https://github.com/panStamp/panstamp) and a [community forum.](http://www.panstamp.org/forum/)
 
-
 ### What's next
 * [Get the library](Get the library)
 
