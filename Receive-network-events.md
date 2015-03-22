@@ -19,5 +19,8 @@ public void deviceRemoved(Network gw, PanStamp dev) {
 
 The ```deviceDetected()``` method is called when a new device is detected (usually when a previously unknown panStamp device sends a message to the network). The ```deviceRemoved``` is called when a device is removed by the application.
 
-Obviously real application logic will be more interesting and complex. 
+Obviously real application logic will be more interesting and complex.
+
+### What's next
+* [Work with registers](Work with registers)
 
