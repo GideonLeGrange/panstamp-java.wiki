@@ -23,4 +23,5 @@ PanStamp dev = nw.getDevice(5);
 ```
 ### What's next
 * [Receive network events](Receive network events)
-* [Work with registers](Work with register)
+* [Read and set device information](Read and set device information)
+* [Work with registers](Work with registers)
