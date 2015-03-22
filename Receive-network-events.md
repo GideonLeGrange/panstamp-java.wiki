@@ -37,5 +37,6 @@ Because the it is quite possible that developers may only be interested in imple
 ```
 
 ### What's next
+* [Read and set device information](Read and set device information)
 * [Work with registers](Work with registers)
 
