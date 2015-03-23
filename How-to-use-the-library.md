@@ -6,14 +6,9 @@ The advanced examples are of interest to users who wish to do deeper integration
 
 # Simple examples 
 Some simple examples show the basics:
-* [Open a network](Open a network)
-* [Work with devices on the network](Work with devices on the network)
-* [Receive network events](Receive network events)
-* [Receive device events](Receive device events)
+* [Working with a network](Working with a network)
 
 # Advanced examples
 
 TBD
 
-### What's next
-* [Open a network](Open a network)
