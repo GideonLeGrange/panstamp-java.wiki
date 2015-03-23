@@ -1,4 +1,4 @@
-The ```PanStamp``` object represents a panStamp wireless device. Instances of ```PanStamp``` objects are obtained by [retrieving them from a ```Network``` instance](Working with a Network#find devices in the network) or by [receiving them from an event](Working with a Network#Handling network events)
+The ```PanStamp``` object represents a panStamp wireless device. Instances of ```PanStamp``` objects are obtained by retrieving them from a ```Network``` instance or by receiving them from an event, as described [here.](Working with a Network)
 
 
 The most useful things to do with the ```PanStamp``` device object is to retrieve it's registers and to receive device events from it. However, for the developer's convenience, some of the more important device registers are unpacked and made available as get and set methods.
