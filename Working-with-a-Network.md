@@ -1,6 +1,6 @@
 The ```Network``` object represents a panStamp wireless network. To obtain the ```Network``` representation for a network, we need to open the serial port and talk to the modem sketch running on the locally connected panStamp. This is usually a panStick USB device with a panStamp plugged in. 
 
-### Open a network
+# Open a network
 
 Here we open the panStick connected to the serial port with a speed of 38400 bps:
 
@@ -13,7 +13,7 @@ nw.close();
 
 In the above example the serial port used is ```/dev/ttyUSB0``` but on Windows it will be something like ```COM3```. 
 
-### Read and set network information
+# Read and set network information
 
 The network settings associated with the panStamp network can be read and changed by using get and set methods on the ```Network``` object.
 
@@ -34,7 +34,7 @@ nw.setNetworkId(0x1234);
 
 Other settings are manipulated in a similar fashion, and reading the API JavaDoc should be sufficient to understand those. 
 	
-### Find devices in the network
+# Find devices in the network
 For a panStamp network to be useful, there must be some panStamp wireless nodes connected to the network. The representations for these nodes can be used by working with ```PanStamp``` object instances. 
 
 We can find out what panStamp devices are currently known to the network. Assuming we have a connected panStamp network ```nw```, we can get the list of devices and print the address for each:
@@ -59,7 +59,7 @@ If we know that a device exists on the network, we can retrieve the ```PanStamp`
 PanStamp dev = nw.getDevice(5);
 ```
 
-### Handling network events
+# Handling network events
 It is possible to attach a listener interface to a ```Network``` to receive notification of network events. The network will call it's event handlers for in the following cases:
 
 * A new panStamp device is detected in the network
@@ -83,7 +83,7 @@ The ```deviceDetected()``` method is called when a new device is detected (usual
 
 Obviously real application logic will be more interesting and complex.
 
-#### Convenience class
+## Convenience class
 
 Because the it is quite possible that developers may only be interested in implementing one of the available interface methods, we provide a simple convenience class implementation of ```NetworkListener``` that can be extended. The user can then only override the method they're interested in. Simply subclass ```AbstractNetworkListener``` and override ```deviceDetected()```:
 
