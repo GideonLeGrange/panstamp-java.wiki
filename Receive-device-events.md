@@ -1,3 +1,0 @@
-TBD
-
-### What's next
