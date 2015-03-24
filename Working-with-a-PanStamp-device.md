@@ -25,7 +25,7 @@ Other settings are manipulated in a similar fashion, and reading the API JavaDoc
 	
 # Find device registers
 
-The panStamp device's registers are represented by the ```Register``` class. All the registers known for a device can be retrieved by using it's ```getRegisters() method. Assuming we have a ```PanStamp``` instance called ```dev```, this will print out the registers for it:
+The panStamp device's registers are represented by the ```Register``` class. All the registers known for a device can be retrieved by using it's ```getRegisters()``` method. Assuming we have a ```PanStamp``` instance called ```dev```, this will print out the registers for it:
 
 ```java
 List<Register> registers = dev.getRegisters();
