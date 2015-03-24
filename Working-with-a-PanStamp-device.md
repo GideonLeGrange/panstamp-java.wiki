@@ -55,4 +55,46 @@ It is possible to attach a listener interface to a ```PanStamp``` to receive not
 * A new register is detected for the device
 * The device needs to go into one of the synchronization states that allows it to receive updates. 
 
-TBD: Explain PanStampListener
+The following examples shows how to implement PanStampListener to receive the above events:
+
+```java
+dev.addListener(new PanStampListener() {
+    @Override
+    public void productCodeChange(PanStamp dev, int manufacturerId, int productId) {
+        System.out.printf("Manufacturer ID/Product ID for device #%d updated to %d/%d\n", dev.getAddress(), manufacturerId, productId);
+    }
+
+    @Override
+    public void syncStateChange(PanStamp dev, int syncState) {
+        System.out.printf("Sync state for device #%d changed to %d\n", dev.getAddress(), syncState);
+    }
+
+    @Override
+    public void registerDetected(PanStamp dev, Register reg) {
+        System.out.printf("Register %d detected for device #%d\n", reg.getId(), dev.getAddress());
+    }
+
+    @Override
+    public void syncRequired(PanStamp dev) {
+        System.out.printf("Sync required for device #%d\n", dev.getAddress());
+    }
+});
+```
+
+The relevant listener methods will be called by the PanStamp class to notify the interface of events. 
+
+## Convenience class
+
+Because the it is quite possible that developers may only be interested in implementing one of the available interface methods, we provide a simple convenience class implementation of ```PanStampListener``` that can be extended. The user can then only override the method they're interested in. Simply subclass ```AbstractPanStampListener``` and override for example ```syncRequired()```:
+
+```java
+   nw.addListener(new AbstractPanStampListener() {
+
+    @Override
+    public void syncRequired(PanStamp dev) {
+		// show popup dialog to tell user to press the sync button
+		new syncButtonDialog(dev).show();
+    }        
+    });
+```
+
