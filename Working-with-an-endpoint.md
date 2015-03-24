@@ -55,4 +55,25 @@ Or a volume control which works with either decibels (dB) or percent (%):
     volume.setValue("%", 50.0); // set volume to 50%
 ```
 
+# Handling register events
 
+It is possible to attach a listener interface to an ```Endpoint``` to receive notification of endpoint events. The endpoint will call it's event handlers when a value is received from the network for the endpoint.
+
+Note that like ```Endpoint```, ```EndpointListener``` is typed. 
+
+The following examples shows how to implement EndpointListener to receive this event:
+
+```java
+    ep.addListener(new EndpointListener<Boolean>() {
+
+        @Override
+        public void valueReceived(Endpoint<Boolean> ep, Boolean value) {
+            System.out.printf("Light was switched %s\n", value ? "on" : "off");
+        }
+    }
+    );
+```
+
+## Convenience class
+
+For completeness sake, we provide a convenience implementation of ```EndpointListener```, called ```AbstractEndpointListener```.
