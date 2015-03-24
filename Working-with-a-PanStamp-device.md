@@ -1,4 +1,4 @@
-The ```PanStamp``` object represents a panStamp wireless device. Instances of ```PanStamp``` objects are obtained by retrieving them from a ```Network``` instance or by receiving them from an event, as described [here.](Working with a Network)
+The ```PanStamp``` class represents a panStamp wireless device. Instances of ```PanStamp``` objects are obtained by retrieving them from a ```Network``` instance or by receiving them from an event, as described [here.](Working with a Network)
 
 # Read and set device information
 
