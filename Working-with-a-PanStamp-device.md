@@ -1,4 +1,4 @@
-The ```PanStamp``` class represents a panStamp wireless device. Instances of ```PanStamp``` objects are obtained by retrieving them from a ```Network``` instance or by receiving them from an event, as described [here.](Working with a Network)
+`The ```PanStamp``` class represents a panStamp wireless device. Instances of ```PanStamp``` objects are obtained by retrieving them from a ```Network``` instance or by receiving them from an event, as described [here.](Working with a Network)
 
 # Read and set device information
 
@@ -88,7 +88,7 @@ The relevant listener methods will be called by the PanStamp class to notify the
 Because the it is quite possible that developers may only be interested in implementing one of the available interface methods, we provide a simple convenience class implementation of ```PanStampListener``` that can be extended. The user can then only override the method they're interested in. Simply subclass ```AbstractPanStampListener``` and override for example ```syncRequired()```:
 
 ```java
-   nw.addListener(new AbstractPanStampListener() {
+   dev.addListener(new AbstractPanStampListener() {
 
     @Override
     public void syncRequired(PanStamp dev) {
@@ -99,3 +99,4 @@ Because the it is quite possible that developers may only be interested in imple
     });
 ```
 
+`
