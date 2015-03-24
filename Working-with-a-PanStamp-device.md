@@ -95,6 +95,7 @@ Because the it is quite possible that developers may only be interested in imple
 		// show popup dialog to tell user to press the sync button
 		new syncButtonDialog(dev).show();
     }        
+	
     });
 ```
 
