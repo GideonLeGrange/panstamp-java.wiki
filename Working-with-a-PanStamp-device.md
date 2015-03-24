@@ -98,5 +98,3 @@ Because the it is quite possible that developers may only be interested in imple
 	
     });
 ```
-
-`
