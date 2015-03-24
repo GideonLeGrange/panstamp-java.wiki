@@ -7,8 +7,11 @@ The advanced examples are of interest to users who wish to do deeper integration
 # Simple examples 
 Some simple examples show the basics:
 * [Working with a network](Working with a network)
+* [Working with a panStamp](Working with a panStamp device)
+* [Working with a register](Working with a register)
+* [Working with an endpoint](Working with an endpoint)
 
 # Advanced examples
 
-TBD
+:warning: Advanced examples coming soon!
 
