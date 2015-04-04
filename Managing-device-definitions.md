@@ -9,7 +9,7 @@ Definitions are typically provided by XML files which are loaded from a director
 To avoid these problems, and to allow developers to write useful applications, the following options for providing defintions are available:
 * Advanced XML loaders are provided, and can be configured to control definition loading.
 * Custom XML loaders can be written to load defintions in an application specific way, while still using the built-in XML parser. 
-* It is also possible to implement device definitions in a way that does not require XML at all. :note: Currently examples of this is not provided. Anybody wishing to try this, must start by implementing DeviceLibrary from scratch. 
+* It is also possible to implement device definitions in a way that does not require XML at all. Currently examples of this is not provided. Anybody wishing to try this, must start by implementing DeviceLibrary from scratch. 
 
 # Using the provided XML loaders
 
