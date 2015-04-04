@@ -39,7 +39,7 @@ The example for ```HttpLibrary``` is similar; the difference is that it is const
 
 :warning: This implementation does not cache definitions to local disc, and is not efficient. While it will work, it will make your application slow. 
 
-# Writing a custome XML loader
+# Writing a custom XML loader
 
 To create an application specific XML loader, simply extend ```XmlDeviceLibrary``` and provide an implementation of ```getStream(String path)``` that will return an XML defintion's text as an ```InputStream``` based on the path specified. A working examples of this, comes from ```FileLibrary```:
 
