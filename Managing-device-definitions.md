@@ -10,8 +10,7 @@ To avoid these problems, and to allow developers to write useful applications, i
 
 # Using specialised XML loaders
 The XML implementation of the ```DeviceLibrary``` is called ```XmlDeviceDefinition```, and the following implementations are provided:
-* ```ClassLoaderLibrary``` - 
-* ```FileLibrary``` -
-* ```HttpLibrary``` - 
+* ```ClassLoaderLibrary``` - Loads XML device definitions using the Java class loader. This is the default implementation used if the user does not supply a device library. 
+* ```FileLibrary``` - Loads XML device defintions from files in a directory. 
+* ```HttpLibrary``` - Loads XML device defintions from a web site. :warning: This implementation does not cache definitions to local disc, and is not efficient.
 
-TBC
