@@ -57,4 +57,16 @@ To create an application specific XML loader, simply extend ```XmlDeviceLibrary`
 
 It is important to note that if the named resource cannot be found, ```getStream()``` is expected to return ```null```. Logging an error is a good idea. 
 
+# Chaning multiple device libraries
+
+It possible to use multiple device libraries to find device defintions. One reason to do this, would be to allow users to add their locally personal defintions to an application (by for example storing them in a configuration directory) while using the standard panStamp definitions for devices running the standard sketches. 
+
+To achieve this, we provide library implementation called ```CompoundDeviceLibrary``` which is constructed with all the device library to search as parameters. Example:
+
+```java
+    nw.setDeviceLibrary(new CompoundDeviceLibrary(
+		new FileLibrary(new File("/usr/local/panstamp/definitions")), 
+		new ClassLoaderLibrary()));
+	
+```
 
