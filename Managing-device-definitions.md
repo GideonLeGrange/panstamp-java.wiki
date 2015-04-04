@@ -9,11 +9,11 @@ Definitions are typically provided by XML files which are loaded from a director
 To avoid these problems, and to allow developers to write useful applications, the following options for providing defintions are available:
 * Advanced XML loaders are provided, and can be configured to control definition loading.
 * Custom XML loaders can be written to load defintions in an application specific way, while still using the built-in XML parser. 
-* It is also possible to implement device definitions in a way that does not require XML at all. Currently examples of this is not provided. Anybody wishing to try this, must start by implementing DeviceLibrary from scratch. 
+* It is also possible to implement device definitions in a way that does not require XML at all. Currently examples of this is not provided. Anybody wishing to try this, must start by implementing ```DeviceLibrary``` from scratch. 
 
 # Using the provided XML loaders
 
-The XML implementation of the ```DeviceLibrary``` is called ```XmlDeviceDefinition```, and the following subclasses are provided:
+The abstract XML implementation of the ```DeviceLibrary``` is called ```XmlDeviceLibrary```, and the following useful subclasses are provided:
 * ```ClassLoaderLibrary``` - Loads XML device definitions using the Java class loader. This is the default implementation used if the user does not supply a device library. It is already set up when you create a ```Network```.
 * ```FileLibrary``` - Loads XML device defintions from files in a directory. 
 * ```HttpLibrary``` - Loads XML device defintions from a web site. 
