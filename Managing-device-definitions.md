@@ -11,12 +11,14 @@ To avoid these problems, and to allow developers to write useful applications, t
 * Custom XML loaders can be written to load defintions in an application specific way, while still using the built-in XML parser. 
 * It is also possible to implement device definitions in a way that does not require XML at all. Currently examples of this is not provided. Anybody wishing to try this, must start by implementing ```DeviceLibrary``` from scratch. 
 
-# Using the provided XML loaders
+# Using the provided XML library implementations
 
 The abstract XML implementation of the ```DeviceLibrary``` is called ```XmlDeviceLibrary```, and the following useful subclasses are provided:
 * ```ClassLoaderLibrary``` - Loads XML device definitions using the Java class loader. This is the default implementation used if the user does not supply a device library. It is already set up when you create a ```Network```.
 * ```FileLibrary``` - Loads XML device defintions from files in a directory. 
 * ```HttpLibrary``` - Loads XML device defintions from a web site. 
+
+It is important to understand that all the XML library implementations expect the XML files to be in a "directory" hierachy with ```devices.xml``` in the "root" and subdirectories for different manufacturers; basically the structure as seen in [the panStamp repository](https://github.com/panStamp/panstamp/tree/master/devices).
 
 
 ## The FileLibrary 
