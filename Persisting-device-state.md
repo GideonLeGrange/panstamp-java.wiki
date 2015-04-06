@@ -9,7 +9,7 @@ The ```DeviceStateStore``` has three methods to implement:
 * ```getRegisterValue()``` - This is used by the panStamp library to retrieve the perviously stored value.
 * ```setRegisterValue()``` - The panStamp library will call this when it wants to save the current register value. 
 
-How these methods are implemented, depends on what the application requires. It is possible to implement different kinds of persistent storage, for example SQL, Java Properties or file storage. 
+How these methods are implemented depends on what the application requires. It is possible to implement different kinds of persistent storage, for example SQL, Java Properties or file storage. 
 
 It is also possible to use this interface to provide the library with values from a configuration file. Here is a partial example where the application knows (presumably from it's configuration file) the product code for the panStamps on the network:
 
