@@ -70,7 +70,7 @@ For completeness sake, we provide a convenience implementation of ```EndpointLis
 
 # Units 
 
-Some endpoints support units which are defined in their device definitions. A very good example is a "Temperature" endpoint which contains conversion from the received temperature to Celcius (C), Farenheit (F) or Kelvin (K). The partial XML device defnition can look something like this:
+Some endpoints support units which are defined in their device definitions. A very good example is a "Temperature" endpoint which contains a conversion from the received temperature to Celcius (C), Farenheit (F) or Kelvin (K). The partial XML device defnition can look something like this:
 
 ```xml
       <endpoint name="Temperature" type="num" dir="inp">
@@ -101,7 +101,7 @@ We can also retrieve the currently selected unit by using ```getUnit()```:
   System.out.printf("It is %.1f degrees %s in the outhouse\n", ep.getValue(), ep.getUnit()); // print value with unit
 ```
 
-We can also read and write endpoint values with a different unit than the currently set one by explicitly calling ```getValue()``` and ```setValue()``` with a unit parameter. Here is a good example: 
+We can read and write endpoint values with a different unit than the currently set one by explicitly calling ```getValue()``` and ```setValue()``` with a unit parameter. Here is a good example: 
 
 ```java
  	Endpoint<Double> ep = reg.getEndpoint("Temperature");
