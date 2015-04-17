@@ -89,7 +89,7 @@ Obviously real application logic will be more interesting and complex.
 
 ## Convenience class
 
-Because the it is quite possible that developers may only be interested in implementing one of the available interface methods, we provide a simple convenience class implementation of ```NetworkListener``` that can be extended. The user can then only override the method they're interested in. Simply subclass ```AbstractNetworkListener``` and override for example ```deviceDetected()```:
+Because it is quite possible that developers may only be interested in implementing one of the available interface methods on ```NetworkListener```, we provide a simple convenience class implementation called ```AbstractNetworkListener``` that can be extended. The user can then override the method they're interested in implementing. Simply subclass ```AbstractNetworkListener``` and override for example ```deviceDetected()```:
 
 ```java
    nw.addListener(new AbstractNetworkListener() {
