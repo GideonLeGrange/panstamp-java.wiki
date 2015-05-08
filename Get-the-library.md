@@ -9,7 +9,7 @@ Add the dependency below to your pom.xml to use the artifact from Maven Central:
 <dependency>
   <groupId>me.legrange</groupId>
   <artifactId>panstamp-java</artifactId>
-  <version>1.1</version>
+  <version>1.2</version>
 </dependency>
 ```
 
