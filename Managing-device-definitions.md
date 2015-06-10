@@ -72,3 +72,4 @@ To achieve this, we provide library implementation called ```CompoundDeviceLibra
 	
 ```
 
+The devices libraries provided to ```CompoundDeviceLibrary``` are searched in the order provided. 
