@@ -1,7 +1,7 @@
  
 Application developers may want to save device state (register values) for a panStamp to allow the state a device was in to be kept between application restarts. This is especially true for devices that go to sleep, for example battery powered devices; the library becomes aware of a device when it receives a message from it, but unless the message happens to be the "Product code" register, it will not know what kind of device it is.
 
-The ```DeviceStateStore``` interface is provided to give an application developer the option to supply the panStamp library with a way of loading and storing register values. The library internally uses this interface to configure a newly detected panStamp using previously stored values. 
+The ```DeviceStateStore``` interface is provided to give an application developer the option to supply the panStamp library with a way of loading and storing register values. The library uses this interface internally to configure a the ```PanStamp``` object for a newly detected device using previously stored values. 
 
 The ```DeviceStateStore``` has three methods to implement:
 
