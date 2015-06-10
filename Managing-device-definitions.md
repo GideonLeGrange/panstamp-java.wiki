@@ -6,9 +6,9 @@ Definitions are typically provided by XML files which are loaded from a director
 * Definitions for user written sketches aren't in the jar. 
 * Advanced developers may not want to use XML definitions, but may prefer some other format.
 
-To avoid these problems, and to allow developers to write useful applications, the following options for providing defintions are available:
+To avoid these problems, and to allow developers to write useful applications, the following options for providing definitions are available:
 * Advanced XML loaders are provided, and can be configured to control definition loading.
-* Custom XML loaders can be written to load defintions in an application specific way, while still using the built-in XML parser. 
+* Custom XML loaders can be written to load definitions in an application specific way, while still using the built-in XML parser. 
 * It is also possible to implement device definitions in a way that does not require XML at all. Currently examples of this is not provided. Anybody wishing to try this, must start by implementing ```DeviceLibrary``` from scratch. 
 
 # Using the provided XML library implementations
@@ -23,7 +23,7 @@ It is important to understand that all the XML library implementations expect th
 
 ## The FileLibrary 
 
-To use the ```FileLibrary``` loader, simply instantiate it tell the ```Network``` to use it by calling ```setDeviceLibrary```. ```FileLibrary``` requires a Java ```File``` instance pointing to the directory containing the defintion hierarchy:
+To use the ```FileLibrary``` loader, simply instantiate it tell the ```Network``` to use it by calling ```setDeviceLibrary```. ```FileLibrary``` requires a Java ```File``` instance pointing to the directory containing the definition hierarchy:
 
 ```java
 	// assume we have a network called nw. 
@@ -43,7 +43,7 @@ The example for ```HttpLibrary``` is similar; the difference is that it is const
 
 # Writing a custom XML loader
 
-To create an application specific XML loader, simply extend ```XmlDeviceLibrary``` and provide an implementation of ```getStream(String path)``` that will return an XML defintion's text as an ```InputStream``` based on the path specified. A working examples of this, comes from ```FileLibrary```:
+To create an application specific XML loader, simply extend ```XmlDeviceLibrary``` and provide an implementation of ```getStream(String path)``` that will return an XML definition's text as an ```InputStream``` based on the path specified. A working examples of this, comes from ```FileLibrary```:
 
 ```java
 	@Override
@@ -61,7 +61,7 @@ It is important to note that if the named resource cannot be found, ```getStream
 
 # Chaining multiple device libraries
 
-It possible to use multiple device libraries to find device defintions. One reason to do this, would be to allow users to add their locally personal defintions to an application (by for example storing them in a configuration directory) while using the standard panStamp definitions for devices running the standard sketches. 
+It possible to use multiple device libraries to find device definitions. One reason to do this, would be to allow users to add their locally stored, personal definitions to an application (by for example storing them in a configuration directory) while using the standard panStamp definitions for devices running the standard sketches. 
 
 To achieve this, we provide library implementation called ```CompoundDeviceLibrary``` which is constructed with all the device library to search as parameters. Example:
 
