@@ -19,5 +19,4 @@ Some simple examples show the basics:
 * [Managing device definitions](Managing device definitions)
 * [Persisting device state](Persisting device state)
 
-:warning: More advanced examples coming soon!
 
