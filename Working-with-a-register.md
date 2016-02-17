@@ -37,6 +37,14 @@ We can also set a register value by calling ```setValue()```. This will send a v
 	reg.setValue(new byte[]{0,1});
 ```
 
+# Request a register value from a panStamp
+
+You can request the latest value for a register from a panStamp. This will generate a SWAP Query message, and if the panStamp is listenening for queries or updates (isn't in sleep mode), it will respond with a register value. This update will generate a `valueReceived` event (see below). 
+
+```java
+	reg.requestValue();
+```
+
 # Find endpoints for a register
 
 Most often, working with register ```byte[]``` values is not the best way to access panStamp data. Typically a register is mapped to one or more endpoint, which offers a friendlier way of reading and setting data. 

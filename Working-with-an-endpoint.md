@@ -45,6 +45,14 @@ Or we can have a volume control which works with volume as a percentage:
     volume.setValue(50.0); // set volume to 50%
 ```
 
+# Request an endpoint value from a panStamp
+
+You can request the latest value for a endpoint from a panStamp. This will generate a SWAP Query message for the register containing the endpoint, and if the panStamp is listenening for queries or updates (isn't in sleep mode), it will respond with a register value, which will update the endpoint values. This update will generate a `valueReceived` event (see below). 
+
+```java
+	ep.requestValue();
+```
+
 # Handling register events
 
 It is possible to attach a listener interface to an ```Endpoint``` to receive notification of endpoint events. The endpoint will call it's event handlers when a value is received from the network for the endpoint.
